@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #1f1f1f;
+  color: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background: #111;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+#flashcardContainer, #quizContainer {
+  margin-top: 1rem;
+}
